@@ -10,6 +10,8 @@ The main objective was to understand how different open-source AI technologies c
 
 Here is a demonstration of my experimental offline multilingual voice assistant, PolyVoice AI.
 
+[Watch PolyVoice AI Demo](demo/auto-detect-eng.mp4)
+
 The demo is intended to showcase the application's interface and the voice interaction workflow.
 
 **Features demonstrated:**
@@ -21,8 +23,6 @@ The demo is intended to showcase the application's interface and the voice inter
 
 **Note:** This is an experimental prototype. Transcription accuracy and response time may vary depending on the hardware, language, and locally available voice models.
 
-
-[Watch PolyVoice AI Demo](demo/auto-detect-eng.mp4)
 
 ## Technologies Explored
 
