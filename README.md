@@ -92,7 +92,7 @@ Large model files, virtual environments, dependencies, and test audio files are 
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/kripa-sharma09/PolyVoiceAI
 cd PolyVoiceAI
 ```
 
