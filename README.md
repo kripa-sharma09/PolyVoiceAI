@@ -12,6 +12,9 @@ Here is a demonstration of my experimental offline multilingual voice assistant,
 
 [Watch PolyVoice AI Demo](demo/auto-detect-eng.mp4)
 
+
+![PolyVoice AI Interface](demo/polyvoice-interface.png)
+
 The demo is intended to showcase the application's interface and the voice interaction workflow.
 
 **Features demonstrated:**
