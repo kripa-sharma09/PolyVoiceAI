@@ -55,7 +55,7 @@ The project was developed and tested in the following environment:
 - **Operating System:** Windows 11
 - **RAM:** 8 GB
 - **GPU:** No dedicated GPU
-- **Python:** Python 3.x (the exact tested version should be specified after verifying the setup)
+- **Python:** Python 3.11
 - **Ollama:** Required to run the local language model
 
 **Note:** Running larger AI models on CPU-based systems with limited RAM may result in slower processing.
