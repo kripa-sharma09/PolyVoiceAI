@@ -1,0 +1,21 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Frontend dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Large speech models
+*.onnx
+*.onnx.json
+
+# Test audio files
+*.wav
+*.m4a
